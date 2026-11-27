@@ -1,0 +1,916 @@
+<!doctype html>
+<html lang="id" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Madhi Jaya Plastik — Pengrajin Sangkar Burung & Aksesoris Berkualitas
+    </title>
+
+    <!-- Google Fonts: Plus Jakarta Sans & Playfair Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Hasil Compile Tailwind CLI -->
+    <link rel="stylesheet" href="assets/css/output.css" />
+  </head>
+  <body
+    class="bg-stone-50 text-stone-800 font-sans antialiased selection:bg-brand-600 selection:text-white"
+  >
+    <!-- ================= NAVBAR (GLASSMORPHISM) ================= -->
+    <header
+      class="fixed top-0 inset-x-0 z-50 bg-white/85 backdrop-blur-md border-b border-stone-200/80 transition-all"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-20">
+          <!-- Logo Brand -->
+          <a href="#beranda" class="flex items-center gap-3 group">
+            <div
+              class="w-10 h-10 rounded-xl bg-brand-800 text-white flex items-center justify-center shadow-sm group-hover:bg-brand-700 transition"
+            >
+              <!-- Ikon Sangkar / Kerajinan SVG -->
+              <svg
+                class="w-6 h-6"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M12 3v2m0 0a7 7 0 017 7v6a2 2 0 01-2 2H7a2 2 0 01-2-2v-6a7 7 0 017-7zm-4 7h8m-8 4h8M9 6.2V18m6-11.8V18"
+                />
+              </svg>
+            </div>
+            <div>
+              <span
+                class="block font-bold text-lg tracking-tight text-stone-900 leading-none"
+                >Madhi Jaya</span
+              >
+              <span
+                class="block text-xs font-medium text-amber-700 tracking-widest uppercase mt-0.5"
+                >Plastik & Sangkar</span
+              >
+            </div>
+          </a>
+
+          <!-- Navigasi Desktop -->
+          <nav
+            class="hidden md:flex items-center gap-8 text-sm font-medium text-stone-600"
+          >
+            <a href="#beranda" class="hover:text-brand-700 transition"
+              >Beranda</a
+            >
+            <a href="#profil" class="hover:text-brand-700 transition"
+              >Profil Usaha</a
+            >
+            <a href="#katalog" class="hover:text-brand-700 transition"
+              >Katalog Produk</a
+            >
+            <a href="#kontak" class="hover:text-brand-700 transition"
+              >Kontak & Lokasi</a
+            >
+          </nav>
+
+          <!-- Tombol CTA Desktop -->
+          <div class="hidden md:flex items-center">
+            <a
+              href="https://wa.me/6289630971502?text=Halo%20Madhi%20Jaya%20Plastik,%20saya%20ingin%20bertanya%20mengenai%20produk%20sangkar%20burung."
+              target="_blank"
+              class="inline-flex items-center gap-2 bg-brand-800 hover:bg-brand-700 text-white text-sm font-semibold px-5 py-2.5 rounded-full shadow-sm hover:shadow transition"
+            >
+              <span>Hubungi Kami</span>
+              <svg
+                class="w-4 h-4"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M14 5l7 7m0 0l-7 7m7-7H3"
+                />
+              </svg>
+            </a>
+          </div>
+
+          <!-- Tombol Hamburger Mobile -->
+          <button
+            id="mobile-menu-btn"
+            aria-label="Buka Menu"
+            class="md:hidden p-2 rounded-lg text-stone-700 hover:bg-stone-100 focus:outline-none"
+          >
+            <svg
+              class="w-6 h-6"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M4 6h16M4 12h16M4 18h16"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Dropdown Menu Mobile -->
+      <div
+        id="mobile-menu"
+        class="hidden md:hidden bg-white border-b border-stone-200 px-4 pt-2 pb-6 space-y-2 shadow-lg"
+      >
+        <a
+          href="#beranda"
+          class="block px-3 py-2.5 rounded-lg text-base font-medium text-stone-700 hover:bg-stone-100"
+          >Beranda</a
+        >
+        <a
+          href="#profil"
+          class="block px-3 py-2.5 rounded-lg text-base font-medium text-stone-700 hover:bg-stone-100"
+          >Profil Usaha</a
+        >
+        <a
+          href="#katalog"
+          class="block px-3 py-2.5 rounded-lg text-base font-medium text-stone-700 hover:bg-stone-100"
+          >Katalog Produk</a
+        >
+        <a
+          href="#kontak"
+          class="block px-3 py-2.5 rounded-lg text-base font-medium text-stone-700 hover:bg-stone-100"
+          >Kontak & Lokasi</a
+        >
+        <div class="pt-2">
+          <a
+            href="https://wa.me/6289630971502?text=Halo%20Madhi%20Jaya%20Plastik,%20saya%20ingin%20bertanya%20mengenai%20produk."
+            target="_blank"
+            class="block text-center bg-brand-800 text-white font-semibold py-3 rounded-xl"
+          >
+            Pesan via WhatsApp
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- ================= HERO SECTION ================= -->
+    <section
+      id="beranda"
+      class="relative pt-32 pb-20 lg:pt-40 lg:pb-28 overflow-hidden"
+    >
+      <!-- Dekorasi Latar Belakang Halus -->
+      <div
+        class="absolute inset-0 -z-10 bg-radial-[at_top_right] from-brand-100/60 via-stone-50 to-amber-50/40"
+      ></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-12 items-center">
+          <!-- Kolom Teks -->
+          <div class="lg:col-span-7 space-y-6">
+            <div
+              class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-100/80 border border-amber-200 text-amber-900 text-xs font-semibold tracking-wide"
+            >
+              <span class="w-2 h-2 rounded-full bg-amber-600"></span>
+              Pengrajin Sangkar Burung & Aksesoris Terpercaya
+            </div>
+
+            <h1
+              class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-stone-900 leading-[1.15]"
+            >
+              Karya Presisi untuk Kenyamanan
+              <span class="text-brand-800">Burung Kesayangan</span> Anda.
+            </h1>
+
+            <p
+              class="text-base sm:text-lg text-stone-600 leading-relaxed max-w-2xl"
+            >
+              UMKM Madhi Jaya Plastik menghadirkan berbagai pilihan sangkar
+              burung dan aksesoris berkualitas tinggi dengan ketelitian
+              pengerjaan, material pilihan, serta desain fungsional untuk harian
+              maupun kontes.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <a
+                href="#katalog"
+                class="inline-flex items-center justify-center gap-2 bg-brand-800 hover:bg-brand-700 text-white font-semibold px-7 py-3.5 rounded-full shadow-md hover:shadow-lg transition"
+              >
+                <span>Lihat Katalog Produk</span>
+                <svg
+                  class="w-4 h-4"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M19 9l-7 7-7-7"
+                  />
+                </svg>
+              </a>
+              <a
+                href="#profil"
+                class="inline-flex items-center justify-center bg-white hover:bg-stone-100 text-stone-800 font-semibold px-7 py-3.5 rounded-full border border-stone-300 transition"
+              >
+                Tentang Pengrajin
+              </a>
+            </div>
+
+            <!-- Indikator Kepercayaan Singkat -->
+            <div
+              class="grid grid-cols-3 gap-6 pt-6 border-t border-stone-200/80 max-w-lg"
+            >
+              <div>
+                <p class="text-2xl font-bold text-stone-900">100%</p>
+                <p class="text-xs text-stone-500 mt-0.5">Pengerjaan Teliti</p>
+              </div>
+              <div>
+                <p class="text-2xl font-bold text-stone-900">Custom</p>
+                <p class="text-xs text-stone-500 mt-0.5">
+                  Terima Pesanan Ukuran
+                </p>
+              </div>
+              <div>
+                <p class="text-2xl font-bold text-stone-900">Lengkap</p>
+                <p class="text-xs text-stone-500 mt-0.5">Sangkar & Aksesoris</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Kolom Visual Utama -->
+          <div class="lg:col-span-5 relative">
+            <div
+              class="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-stone-200 aspect-4/5"
+            >
+              <!-- Ganti src dengan foto terbaik produk Madhi Jaya Plastik -->
+              <img
+                src="assets/img/hero-sangkar.jpg"
+                alt="Koleksi Sangkar Burung Madhi Jaya Plastik"
+                onerror="
+                  this.src =
+                    'data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22800%22 height=%221000%22 viewBox=%220 0 800 1000%22><rect fill=%22%23084d35%22 width=%22800%22 height=%221000%22/><text fill=%22%23d3f4e3%22 font-family=%22sans-serif%22 font-size=%2228%22 font-weight=%22bold%22 x=%2250%25%22 y=%2248%25%22 text-anchor=%22middle%22>Foto Utama Produk</text><text fill=%22%23a7f3d0%22 font-family=%22sans-serif%22 font-size=%2218%22 x=%2250%25%22 y=%2253%25%22 text-anchor=%22middle%22>assets/img/hero-sangkar.jpg</text></svg>'
+                "
+                class="w-full h-full object-cover"
+              />
+            </div>
+
+            <!-- Kartu Melayang Estetik -->
+            <div
+              class="absolute -bottom-6 -left-4 sm:-left-6 bg-white/95 backdrop-blur-md p-4 sm:p-5 rounded-2xl shadow-xl border border-stone-100 max-w-xs"
+            >
+              <div class="flex items-center gap-3.5">
+                <div
+                  class="w-12 h-12 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center shrink-0"
+                >
+                  <svg
+                    class="w-6 h-6"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"
+                    />
+                  </svg>
+                </div>
+                <div>
+                  <p class="text-sm font-bold text-stone-900">
+                    Kualitas Terjamin
+                  </p>
+                  <p class="text-xs text-stone-500 mt-0.5">
+                    Konstruksi kokoh, presisi, & awet digunakan jangka panjang.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROFIL USAHA (ABOUT US) ================= -->
+    <section id="profil" class="py-20 bg-white border-y border-stone-200/70">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-12 items-center">
+          <!-- Foto Bengkel / Proses Produksi -->
+          <div class="lg:col-span-6 order-2 lg:order-1">
+            <div class="grid grid-cols-2 gap-4">
+              <div
+                class="rounded-2xl overflow-hidden shadow-md aspect-3/4 bg-stone-100"
+              >
+                <img
+                  src="assets/img/proses-1.jpg"
+                  alt="Proses Pengerjaan Sangkar"
+                  onerror="
+                    this.src =
+                      'data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22800%22><rect fill=%22%23e7e5e4%22 width=%22600%22 height=%22800%22/><text fill=%22%2357534e%22 font-family=%22sans-serif%22 font-size=%2220%22 x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22>Foto Produksi 1</text></svg>'
+                  "
+                  class="w-full h-full object-cover"
+                />
+              </div>
+              <div
+                class="rounded-2xl overflow-hidden shadow-md aspect-3/4 bg-stone-100 mt-8"
+              >
+                <img
+                  src="assets/img/proses-2.jpg"
+                  alt="Detail Aksesoris Sangkar"
+                  onerror="
+                    this.src =
+                      'data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22800%22><rect fill=%22%23d6d3d1%22 width=%22600%22 height=%22800%22/><text fill=%22%2344403c%22 font-family=%22sans-serif%22 font-size=%2220%22 x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22>Foto Produksi 2</text></svg>'
+                  "
+                  class="w-full h-full object-cover"
+                />
+              </div>
+            </div>
+          </div>
+
+          <!-- Deskripsi Profil Usaha -->
+          <div class="lg:col-span-6 order-1 lg:order-2 space-y-6">
+            <span
+              class="text-xs font-bold tracking-widest uppercase text-brand-700"
+              >Tentang Kami</span
+            >
+            <h2
+              class="font-serif text-3xl sm:text-4xl font-bold text-stone-900 leading-tight"
+            >
+              Dedikasi Kerajinan Tangan dari UMKM Madhi Jaya Plastik
+            </h2>
+            <p class="text-stone-600 leading-relaxed">
+              [Isi sejarah singkat berdirinya Madhi Jaya Plastik dari hasil
+              wawancara]. Berawal dari ketekunan dalam memproduksi perlengkapan
+              hobi burung kicau, kami terus berinovasi menghadirkan sangkar
+              burung dan komponen aksesoris plastik yang kuat, rapi, dan
+              bernilai estetika tinggi.
+            </p>
+            <p class="text-stone-600 leading-relaxed">
+              Setiap produk melewati proses perakitan yang teliti untuk
+              memastikan keamanan dan kenyamanan bagi burung peliharaan maupun
+              kemudahan perawatan bagi pemiliknya.
+            </p>
+
+            <!-- 3 Pilar Keunggulan -->
+            <div class="space-y-4 pt-2">
+              <div
+                class="flex items-start gap-4 p-4 rounded-2xl bg-stone-50 border border-stone-100"
+              >
+                <div
+                  class="w-10 h-10 rounded-xl bg-brand-100 text-brand-800 flex items-center justify-center shrink-0 font-bold"
+                >
+                  01
+                </div>
+                <div>
+                  <h3 class="font-bold text-stone-900 text-sm">
+                    Material Pilihan & Tahan Cuaca
+                  </h3>
+                  <p class="text-xs text-stone-600 mt-1">
+                    Menggunakan bahan plastik dan rangka berkualitas yang kokoh,
+                    ringan, serta mudah dibersihkan.
+                  </p>
+                </div>
+              </div>
+              <div
+                class="flex items-start gap-4 p-4 rounded-2xl bg-stone-50 border border-stone-100"
+              >
+                <div
+                  class="w-10 h-10 rounded-xl bg-amber-100 text-amber-800 flex items-center justify-center shrink-0 font-bold"
+                >
+                  02
+                </div>
+                <div>
+                  <h3 class="font-bold text-stone-900 text-sm">
+                    Detail Pengerjaan Presisi
+                  </h3>
+                  <p class="text-xs text-stone-600 mt-1">
+                    Jarak jeruji yang akurat dan sambungan rapi demi keamanan
+                    maksimal burung kesayangan Anda.
+                  </p>
+                </div>
+              </div>
+              <div
+                class="flex items-start gap-4 p-4 rounded-2xl bg-stone-50 border border-stone-100"
+              >
+                <div
+                  class="w-10 h-10 rounded-xl bg-brand-100 text-brand-800 flex items-center justify-center shrink-0 font-bold"
+                >
+                  03
+                </div>
+                <div>
+                  <h3 class="font-bold text-stone-900 text-sm">
+                    Harga Langsung Pengrajin
+                  </h3>
+                  <p class="text-xs text-stone-600 mt-1">
+                    Melayani pembelian satuan untuk penghobi maupun partai
+                    grosir untuk toko perlengkapan burung.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= KATALOG PRODUK ================= -->
+    <section id="katalog" class="py-20 bg-stone-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Header Section -->
+        <div class="text-center max-w-2xl mx-auto space-y-3 mb-12">
+          <span
+            class="text-xs font-bold tracking-widest uppercase text-brand-700"
+            >Etalase Digital</span
+          >
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-stone-900">
+            Katalog Sangkar & Aksesoris
+          </h2>
+          <p class="text-sm sm:text-base text-stone-600">
+            Pilih produk di bawah ini untuk melihat spesifikasi lengkap atau
+            langsung terhubung dengan admin kami melalui WhatsApp.
+          </p>
+        </div>
+
+        <!-- Filter Kategori Interaktif -->
+        <div
+          class="flex flex-wrap items-center justify-center gap-2.5 mb-10"
+          id="filter-buttons"
+        >
+          <button
+            data-filter="semua"
+            class="filter-btn active px-5 py-2.5 rounded-full text-sm font-semibold bg-brand-800 text-white shadow-sm transition"
+          >
+            Semua Produk
+          </button>
+          <button
+            data-filter="sangkar"
+            class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold bg-white text-stone-600 border border-stone-200 hover:bg-stone-100 transition"
+          >
+            Sangkar Burung
+          </button>
+          <button
+            data-filter="aksesoris"
+            class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold bg-white text-stone-600 border border-stone-200 hover:bg-stone-100 transition"
+          >
+            Aksesoris Sangkar
+          </button>
+        </div>
+
+        <!-- Grid Katalog Produk -->
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8" id="product-grid">
+          <!-- ITEM PRODUK 1 -->
+          <article
+            class="product-card card-hover group bg-white rounded-3xl overflow-hidden border border-stone-200/80 shadow-sm hover:shadow-xl flex flex-col"
+            data-category="sangkar"
+          >
+            <div class="relative aspect-4/3 overflow-hidden bg-stone-100">
+              <img
+                src="assets/img/produk-1.jpg"
+                alt="Sangkar Burung Kotak Harian"
+                onerror="
+                  this.src =
+                    'data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22800%22 height=%22600%22><rect fill=%22%23f5f5f4%22 width=%22800%22 height=%22600%22/><text fill=%22%2378716c%22 font-family=%22sans-serif%22 font-size=%2222%22 x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22>Foto Produk 1 (Sangkar)</text></svg>'
+                "
+                class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+              />
+              <span
+                class="absolute top-4 left-4 bg-white/90 backdrop-blur-sm text-stone-800 text-xs font-bold px-3 py-1 rounded-full shadow-sm"
+              >
+                Sangkar Burung
+              </span>
+            </div>
+            <div class="p-6 flex-1 flex flex-col justify-between space-y-5">
+              <div>
+                <div class="flex items-start justify-between gap-2">
+                  <h3
+                    class="font-bold text-lg text-stone-900 group-hover:text-brand-800 transition"
+                  >
+                    [Nama Model Sangkar 1]
+                  </h3>
+                </div>
+                <p class="text-sm text-stone-500 mt-1.5 line-clamp-2">
+                  [Deskripsi singkat produk, misalnya: Cocok untuk burung kacer,
+                  kenari, dan cucak ijo dengan rangka kokoh].
+                </p>
+                <!-- Tag Spesifikasi Singkat -->
+                <div class="flex flex-wrap gap-2 mt-4">
+                  <span
+                    class="text-xs bg-stone-100 text-stone-700 px-2.5 py-1 rounded-md font-medium"
+                    >Bahan: [Plastik / Kayu]</span
+                  >
+                  <span
+                    class="text-xs bg-stone-100 text-stone-700 px-2.5 py-1 rounded-md font-medium"
+                    >Ukuran: [40x40 cm]</span
+                  >
+                </div>
+              </div>
+
+              <div class="pt-4 border-t border-stone-100 space-y-3">
+                <div class="flex items-center justify-between">
+                  <span class="text-xs text-stone-400">Estimasi Harga</span>
+                  <span class="font-bold text-base text-brand-800"
+                    >[Rp 150.000]</span
+                  >
+                </div>
+                <div class="grid grid-cols-2 gap-2.5">
+                  <button
+                    onclick="
+                      openModal(
+                        'Nama Model Sangkar 1',
+                        'Sangkar Burung',
+                        'Plastik Tebal & Jeruji Fiber',
+                        '40 x 40 x 65 cm',
+                        'Kacer, Cucak Ijo, Kenari',
+                        'Rp 150.000',
+                        'Konstruksi presisi, mudah dibersihkan, sudah termasuk cepuk pakan dan tangkringan.',
+                      )
+                    "
+                    class="px-3 py-2.5 rounded-xl border border-stone-300 text-stone-700 hover:bg-stone-50 text-xs font-semibold transition"
+                  >
+                    Detail Spek
+                  </button>
+                  <a
+                    href="https://wa.me/6289630971502?text=Halo%20Madhi%20Jaya%20Plastik,%20saya%20tertarik%20memesan%20produk%20*Nama%20Model%20Sangkar%201*.%20Mohon%20info%20ketersediaannya."
+                    target="_blank"
+                    class="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold transition shadow-sm"
+                  >
+                    <span>Pesan WA</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- ITEM PRODUK 2 -->
+          <article
+            class="product-card card-hover group bg-white rounded-3xl overflow-hidden border border-stone-200/80 shadow-sm hover:shadow-xl flex flex-col"
+            data-category="sangkar"
+          >
+            <div class="relative aspect-4/3 overflow-hidden bg-stone-100">
+              <img
+                src="assets/img/produk-2.jpg"
+                alt="Sangkar Bulat Pleci / Lovebird"
+                onerror="
+                  this.src =
+                    'data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22800%22 height=%22600%22><rect fill=%22%23f5f5f4%22 width=%22800%22 height=%22600%22/><text fill=%22%2378716c%22 font-family=%22sans-serif%22 font-size=%2222%22 x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22>Foto Produk 2 (Sangkar Bulat)</text></svg>'
+                "
+                class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+              />
+              <span
+                class="absolute top-4 left-4 bg-amber-100 text-amber-900 text-xs font-bold px-3 py-1 rounded-full shadow-sm"
+              >
+                Best Seller
+              </span>
+            </div>
+            <div class="p-6 flex-1 flex flex-col justify-between space-y-5">
+              <div>
+                <h3
+                  class="font-bold text-lg text-stone-900 group-hover:text-brand-800 transition"
+                >
+                  [Nama Model Sangkar 2]
+                </h3>
+                <p class="text-sm text-stone-500 mt-1.5 line-clamp-2">
+                  [Deskripsi singkat produk, misalnya: Desain kapsul ringan dan
+                  kuat, pilihan warna variatif untuk burung kecil].
+                </p>
+                <div class="flex flex-wrap gap-2 mt-4">
+                  <span
+                    class="text-xs bg-stone-100 text-stone-700 px-2.5 py-1 rounded-md font-medium"
+                    >Bahan: [Full Plastik PVC]</span
+                  >
+                  <span
+                    class="text-xs bg-stone-100 text-stone-700 px-2.5 py-1 rounded-md font-medium"
+                    >Diameter: [33 cm]</span
+                  >
+                </div>
+              </div>
+
+              <div class="pt-4 border-t border-stone-100 space-y-3">
+                <div class="flex items-center justify-between">
+                  <span class="text-xs text-stone-400">Estimasi Harga</span>
+                  <span class="font-bold text-base text-brand-800"
+                    >[Rp 120.000]</span
+                  >
+                </div>
+                <div class="grid grid-cols-2 gap-2.5">
+                  <button
+                    onclick="
+                      openModal(
+                        'Nama Model Sangkar 2',
+                        'Sangkar Burung',
+                        'Full Plastik PVC Lentur & Kuat',
+                        'Diameter 33 cm, Tinggi 70 cm',
+                        'Lovebird, Pleci, Parkit',
+                        'Rp 120.000',
+                        'Anti karat, ringan dibawa gantang, tersedia pilihan warna merah, biru, dan hijau.',
+                      )
+                    "
+                    class="px-3 py-2.5 rounded-xl border border-stone-300 text-stone-700 hover:bg-stone-50 text-xs font-semibold transition"
+                  >
+                    Detail Spek
+                  </button>
+                  <a
+                    href="https://wa.me/6289630971502?text=Halo%20Madhi%20Jaya%20Plastik,%20saya%20tertarik%20memesan%20produk%20*Nama%20Model%20Sangkar%202*.%20Mohon%20info%20ketersediaannya."
+                    target="_blank"
+                    class="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold transition shadow-sm"
+                  >
+                    <span>Pesan WA</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- ITEM PRODUK 3 (AKSESORIS) -->
+          <article
+            class="product-card card-hover group bg-white rounded-3xl overflow-hidden border border-stone-200/80 shadow-sm hover:shadow-xl flex flex-col"
+            data-category="aksesoris"
+          >
+            <div class="relative aspect-4/3 overflow-hidden bg-stone-100">
+              <img
+                src="assets/img/produk-3.jpg"
+                alt="Paket Aksesoris Sangkar Burung"
+                onerror="
+                  this.src =
+                    'data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22800%22 height=%22600%22><rect fill=%22%23f5f5f4%22 width=%22800%22 height=%22600%22/><text fill=%22%2378716c%22 font-family=%22sans-serif%22 font-size=%2222%22 x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22>Foto Produk 3 (Aksesoris)</text></svg>'
+                "
+                class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+              />
+              <span
+                class="absolute top-4 left-4 bg-white/90 backdrop-blur-sm text-stone-800 text-xs font-bold px-3 py-1 rounded-full shadow-sm"
+              >
+                Aksesoris
+              </span>
+            </div>
+            <div class="p-6 flex-1 flex flex-col justify-between space-y-5">
+              <div>
+                <h3
+                  class="font-bold text-lg text-stone-900 group-hover:text-brand-800 transition"
+                >
+                  [Nama Aksesoris / Cepuk / Pion]
+                </h3>
+                <p class="text-sm text-stone-500 mt-1.5 line-clamp-2">
+                  [Deskripsi singkat aksesoris, misalnya: Cepuk pakan & minum
+                  plastik tebal, tebok bawah, maupun pion gantungan].
+                </p>
+                <div class="flex flex-wrap gap-2 mt-4">
+                  <span
+                    class="text-xs bg-stone-100 text-stone-700 px-2.5 py-1 rounded-md font-medium"
+                    >Bahan: [Plastik PP]</span
+                  >
+                  <span
+                    class="text-xs bg-stone-100 text-stone-700 px-2.5 py-1 rounded-md font-medium"
+                    >Grosir / Ecer</span
+                  >
+                </div>
+              </div>
+
+              <div class="pt-4 border-t border-stone-100 space-y-3">
+                <div class="flex items-center justify-between">
+                  <span class="text-xs text-stone-400">Estimasi Harga</span>
+                  <span class="font-bold text-base text-brand-800"
+                    >[Mulai Rp 10.000]</span
+                  >
+                </div>
+                <div class="grid grid-cols-2 gap-2.5">
+                  <button
+                    onclick="
+                      openModal(
+                        'Paket Aksesoris Sangkar',
+                        'Aksesoris Sangkar',
+                        'Plastik PP Original Tebal',
+                        'Universal (Semua Ukuran)',
+                        'Semua Jenis Burung',
+                        'Mulai Rp 10.000',
+                        'Tersedia cepuk pakan, karpet kotoran, tebok plastik motif, dan gantungan lipat.',
+                      )
+                    "
+                    class="px-3 py-2.5 rounded-xl border border-stone-300 text-stone-700 hover:bg-stone-50 text-xs font-semibold transition"
+                  >
+                    Detail Spek
+                  </button>
+                  <a
+                    href="https://wa.me/6289630971502?text=Halo%20Madhi%20Jaya%20Plastik,%20saya%20ingin%20bertanya%20daftar%20harga%20*Aksesoris%20Sangkar*."
+                    target="_blank"
+                    class="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold transition shadow-sm"
+                  >
+                    <span>Pesan WA</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CTA BANNER PEMESANAN ================= -->
+    <section class="py-16 px-4 sm:px-6 lg:px-8">
+      <div
+        class="max-w-6xl mx-auto rounded-3xl bg-brand-900 text-white p-8 sm:p-12 lg:p-16 relative overflow-hidden shadow-xl"
+      >
+        <div class="relative z-10 max-w-2xl space-y-5">
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold leading-tight">
+            Butuh Pesanan Khusus atau Pembelian Partai Grosir?
+          </h2>
+          <p class="text-brand-100 text-sm sm:text-base leading-relaxed">
+            Konsultasikan kebutuhan ukuran, model sangkar, maupun stok aksesoris
+            langsung dengan pengrajin Madhi Jaya Plastik. Kami siap melayani
+            pengiriman dalam maupun luar daerah.
+          </p>
+          <div class="pt-2">
+            <a
+              href="https://wa.me/6289630971502?text=Halo%20Madhi%20Jaya%20Plastik,%20saya%20ingin%20konsultasi%20pemesanan%20sangkar%20burung."
+              target="_blank"
+              class="inline-flex items-center gap-2.5 bg-amber-500 hover:bg-amber-400 text-stone-950 font-bold px-7 py-3.5 rounded-full transition shadow-lg"
+            >
+              <span>Chat WhatsApp Sekarang</span>
+              <svg
+                class="w-5 h-5"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M17 8l4 4m0 0l-4 4m4-4H3"
+                />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FOOTER & LOKASI ================= -->
+    <footer id="kontak" class="bg-stone-900 text-stone-300 pt-16 pb-10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div
+          class="grid md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-stone-800"
+        >
+          <!-- Info UMKM -->
+          <div class="lg:col-span-4 space-y-4">
+            <h3 class="text-white font-bold text-xl">Madhi Jaya Plastik</h3>
+            <p class="text-sm text-stone-400 leading-relaxed">
+              UMKM pengrajin sangkar burung dan aksesoris berkualitas.
+              Mengutamakan ketelitian, kekuatan bahan, dan kepuasan pelanggan.
+            </p>
+            <div class="text-sm space-y-2 pt-2">
+              <p>
+                <strong class="text-white">Alamat:</strong> [Isi Alamat Lengkap
+                Bengkel / Toko]
+              </p>
+              <p>
+                <strong class="text-white">Jam Operasional:</strong> [Senin -
+                Sabtu, 08.00 - 17.00 WIB]
+              </p>
+              <p>
+                <strong class="text-white">WhatsApp:</strong> [0896-3097-1502]
+              </p>
+            </div>
+          </div>
+
+          <!-- Navigasi Cepat -->
+          <div class="lg:col-span-3 space-y-3">
+            <h4
+              class="text-white font-semibold text-sm uppercase tracking-wider"
+            >
+              Menu Navigasi
+            </h4>
+            <ul class="space-y-2.5 text-sm text-stone-400">
+              <li>
+                <a href="#beranda" class="hover:text-white transition"
+                  >Beranda</a
+                >
+              </li>
+              <li>
+                <a href="#profil" class="hover:text-white transition"
+                  >Profil Usaha</a
+                >
+              </li>
+              <li>
+                <a href="#katalog" class="hover:text-white transition"
+                  >Katalog Produk</a
+                >
+              </li>
+              <li>
+                <a href="#kontak" class="hover:text-white transition"
+                  >Kontak & Peta Lokasi</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Embed Google Maps -->
+          <div class="lg:col-span-5 space-y-3">
+            <h4
+              class="text-white font-semibold text-sm uppercase tracking-wider"
+            >
+              Lokasi Workshop
+            </h4>
+            <div
+              class="rounded-2xl overflow-hidden bg-stone-800 h-48 border border-stone-700 flex items-center justify-center text-xs text-stone-400"
+            >
+              <!-- Ganti div ini dengan tag iframe Google Maps dari lokasi Madhi Jaya Plastik -->
+              <p class="px-4 text-center">
+                [Tempelkan kode iframe Google Maps lokasi UMKM Madhi Jaya
+                Plastik di sini]
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-stone-500 gap-4"
+        >
+          <p>&copy; 2026 UMKM Madhi Jaya Plastik. Hak Cipta Dilindungi.</p>
+          <p>
+            Dikembangkan &copy;Rheza Dwi Saputro untuk Program Praktek Industri
+            & Dunia Kerja
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ================= MODAL DETAIL SPESIFIKASI PRODUK ================= -->
+    <div
+      id="spec-modal"
+      class="fixed inset-0 z-50 hidden items-center justify-center bg-stone-950/60 backdrop-blur-sm p-4"
+    >
+      <div
+        class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl relative"
+      >
+        <button
+          onclick="closeModal()"
+          aria-label="Tutup"
+          class="absolute top-5 right-5 w-9 h-9 rounded-full bg-stone-100 hover:bg-stone-200 flex items-center justify-center text-stone-600"
+        >
+          ✕
+        </button>
+        <span
+          id="modal-category"
+          class="text-xs font-bold uppercase tracking-wider text-brand-700 bg-brand-50 px-3 py-1 rounded-full"
+          >Kategori</span
+        >
+        <h3
+          id="modal-title"
+          class="font-serif text-2xl font-bold text-stone-900 mt-3"
+        >
+          Nama Produk
+        </h3>
+        <p id="modal-desc" class="text-sm text-stone-600 mt-2 leading-relaxed">
+          Deskripsi lengkap produk.
+        </p>
+
+        <div
+          class="mt-5 bg-stone-50 rounded-2xl p-4 space-y-2.5 text-sm border border-stone-100"
+        >
+          <div class="flex justify-between">
+            <span class="text-stone-500">Material Utama:</span
+            ><span id="modal-material" class="font-semibold text-stone-800"
+              >-</span
+            >
+          </div>
+          <div class="flex justify-between">
+            <span class="text-stone-500">Dimensi / Ukuran:</span
+            ><span id="modal-size" class="font-semibold text-stone-800">-</span>
+          </div>
+          <div class="flex justify-between">
+            <span class="text-stone-500">Rekomendasi Burung:</span
+            ><span id="modal-bird" class="font-semibold text-stone-800">-</span>
+          </div>
+          <div class="flex justify-between pt-2 border-t border-stone-200">
+            <span class="text-stone-500">Estimasi Harga:</span
+            ><span id="modal-price" class="font-bold text-brand-800">-</span>
+          </div>
+        </div>
+
+        <div class="mt-6">
+          <a
+            id="modal-wa-link"
+            href="#"
+            target="_blank"
+            class="block w-full text-center bg-emerald-600 hover:bg-emerald-700 text-white font-semibold py-3.5 rounded-xl transition shadow-md"
+          >
+            Tanya & Pesan Produk Ini via WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Pemanggilan File JavaScript Eksternal -->
+    <script src="assets/js/script.js"></script>
+  </body>
+</html>

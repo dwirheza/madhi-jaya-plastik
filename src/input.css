@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+  --font-serif: "Playfair Display", serif;
+  --color-brand-50: #f2fbf7;
+  --color-brand-100: #d3f4e3;
+  --color-brand-600: #0d7a53;
+  --color-brand-700: #0a6142;
+  --color-brand-800: #084d35;
+  --color-brand-900: #063f2c;
+}
+
+.card-hover {
+  transition: all 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.card-hover:hover {
+  transform: translateY(-6px);
+}

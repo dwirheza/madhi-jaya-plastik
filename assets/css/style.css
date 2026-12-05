@@ -72,6 +72,7 @@
     --radius-3xl: 1.5rem;
     --blur-sm: 8px;
     --blur-md: 12px;
+    --aspect-video: 16 / 9;
     --default-transition-duration: 150ms;
     --default-transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
     --default-font-family: var(--font-sans);
@@ -362,8 +363,8 @@
   .aspect-4\/5 {
     aspect-ratio: 4/5;
   }
-  .aspect-16\/9 {
-    aspect-ratio: 16/9;
+  .aspect-video {
+    aspect-ratio: var(--aspect-video);
   }
   .h-2 {
     height: calc(var(--spacing) * 2);
